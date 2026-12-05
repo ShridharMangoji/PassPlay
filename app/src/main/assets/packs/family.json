@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "packId": "family",
+  "words": [
+    "Sunday Brunch", "Family Photo", "Board Game Night", "Grandma Recipe", "Festival Lights",
+    "Road Trip Snacks", "Birthday Cake", "Garden Swing", "Story Time", "Picnic Basket",
+    "Puzzle Piece", "Movie Popcorn", "Kite Flying", "Bedtime Story", "Holiday Feast"
+  ],
+  "truths": [
+    "What is your favorite family holiday tradition every year?",
+    "Who in this room makes the tastiest homemade meal?",
+    "What is the funniest family road-trip story everyone still retells?",
+    "Who in the family is the hardest to beat at board games?",
+    "What was your favorite childhood toy or game?",
+    "Who here tells the best dad jokes or puns?",
+    "What is one skill a family member taught you that you still use?",
+    "Which family photo always makes everyone burst out laughing?"
+  ],
+  "dares": [
+    "Tell your best corny joke—if nobody groans, do a silly bow!",
+    "Act out how the person to your left wakes up in the morning (kindly!).",
+    "Lead everyone in a synchronized 10-second stretch break.",
+    "Pretend you are a famous TV chef presenting tonight's dinner.",
+    "Name 5 awesome things about this group in 10 seconds.",
+    "Do a cheerful robot dance for 10 seconds.",
+    "Mime flying a kite in super windy weather for 15 seconds.",
+    "Give the youngest and oldest player a giant high-five!"
+  ],
+  "wkwb": [
+    {"prompt": "What is {STAR}'s favorite Sunday family activity?", "kind": "choice", "options": ["Big feast together", "Card & board games", "Park picnic", "Afternoon movie"]},
+    {"prompt": "How likely is {STAR} to laugh at their own joke (1–10)?", "kind": "slider", "min": 1, "max": 10},
+    {"prompt": "Which festival treat does {STAR} grab first?", "kind": "choice", "options": ["Laddu / Sweets", "Warm cake", "Savory snacks", "All of them!"]},
+    {"prompt": "Does {STAR} always check if all lights are switched off?", "kind": "yes_no"},
+    {"prompt": "What chore does {STAR} secretly dodge the fastest?", "kind": "choice", "options": ["Folding laundry", "Doing dishes", "Grocery shopping", "Dusting shelves"]}
+  ],
+  "identities": [
+    {"secret": "Picnic", "decoy": "Barbecue", "category": "Family"},
+    {"secret": "Ludo", "decoy": "Snakes & Ladders", "category": "Games"},
+    {"secret": "Lantern", "decoy": "Sparkler", "category": "Festivals"},
+    {"secret": "Album", "decoy": "Scrapbook", "category": "Memories"},
+    {"secret": "Porch", "decoy": "Balcony", "category": "Home"}
+  ],
+  "wyr": [
+    {"a": "Have a giant treehouse in the backyard", "b": "Have a cozy home movie theater", "category": "Family"},
+    {"a": "Go on a cross-country train trip together", "b": "Rent a lakeside cabin together", "category": "Family"},
+    {"a": "Host a family cook-off", "b": "Host a family talent show", "category": "Family"},
+    {"a": "Every weekend is game night", "b": "Every weekend is picnic day", "category": "Family"},
+    {"a": "Have a talking family dog", "b": "Have a chess-playing family cat", "category": "Family"}
+  ]
+}

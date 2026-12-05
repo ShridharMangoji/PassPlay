@@ -1,0 +1,6 @@
+{
+  "name": "PassPlay",
+  "description": "One phone. Pass it around. Everyone plays. Six offline party games with local scoreboards, custom questions, themed packs, and shareable challenge cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

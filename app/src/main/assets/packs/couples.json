@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "packId": "couples",
+  "words": [
+    "Candlelight Dinner", "First Date", "Slow Dance", "Stargazing", "Love Letter",
+    "Sunset Walk", "Picnic Blanket", "Couple Selfie", "Movie Cuddle", "Road Trip",
+    "Surprise Bouquet", "Inside Joke", "Shared Playlist", "Coffee Date", "Anniversary"
+  ],
+  "truths": [
+    "What was your exact first impression of your partner or closest person here?",
+    "Which tiny habit of theirs secretly makes you smile every time?",
+    "What is the funniest miscommunication you two still laugh about?",
+    "Which song immediately reminds you of your favorite date night?",
+    "Who is more stubborn when deciding what to eat for dinner?",
+    "What is one dream trip you two haven't taken yet?",
+    "What was the moment you realized you were a great team?",
+    "What is the sweetest surprise anyone has ever planned for you?"
+  ],
+  "dares": [
+    "Give your partner (or player across from you) a 15-second dramatic rom-com speech.",
+    "Re-enact your favorite shared memory in 15 seconds of silent charades.",
+    "Do a synchronized slow-motion high-five and victory bow together.",
+    "Serenade the room with 2 lines of a made-up love song about pizza.",
+    "Hold eye contact for 15 seconds without laughing—first to smile loses!",
+    "Describe why your teammate is awesome using only 5 enthusiastic adjectives.",
+    "Plan a dream 24-hour date itinerary out loud in under 20 seconds.",
+    "Give a dramatic Oscar speech thanking your partner for putting up with you."
+  ],
+  "wkwb": [
+    {"prompt": "What is {STAR}'s ideal cozy date night?", "kind": "choice", "options": ["Homemade dinner & movie", "Rooftop stargazing", "Late-night ice cream drive", "Board games & snacks"]},
+    {"prompt": "How romantic is {STAR} with surprise gifts (1–10)?", "kind": "slider", "min": 1, "max": 10},
+    {"prompt": "Who usually wins the thermostat battle with {STAR}?", "kind": "choice", "options": ["Freezing AC lover", "Warm & cozy blanket fan", "Windows wide open", "Compromise champion"]},
+    {"prompt": "Does {STAR} secretly steal fries from other people's plates?", "kind": "yes_no"},
+    {"prompt": "What love language does {STAR} appreciate most?", "kind": "choice", "options": ["Quality time", "Thoughtful words", "Little acts of care", "Fun surprises"]}
+  ],
+  "identities": [
+    {"secret": "Bouquet", "decoy": "Garland", "category": "Romance"},
+    {"secret": "Picnic", "decoy": "Brunch", "category": "Dates"},
+    {"secret": "Stargazing", "decoy": "Moonwalk", "category": "Dates"},
+    {"secret": "Postcard", "decoy": "Love Note", "category": "Keepsakes"},
+    {"secret": "Waltz", "decoy": "Tango", "category": "Dance"}
+  ],
+  "wyr": [
+    {"a": "Surprise weekend road trip", "b": "Planned luxury beach getaway", "category": "Couples"},
+    {"a": "Cook a fancy 3-course meal together", "b": "Try a mystery street-food tour together", "category": "Couples"},
+    {"a": "Match outfits on vacation", "b": "Create a silly couple handshake for photos", "category": "Couples"},
+    {"a": "Watch sunrise from a hilltop", "b": "Watch sunset from a sailboat", "category": "Couples"},
+    {"a": "Never argue about what to watch", "b": "Never argue about what to eat", "category": "Couples"}
+  ]
+}

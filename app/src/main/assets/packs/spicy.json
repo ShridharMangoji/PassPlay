@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "packId": "spicy",
+  "words": [
+    "Secret Crush", "Midnight Text", "Cheeky Flirt", "Blind Date", "Red Flag",
+    "Green Flag", "Heartbreaker", "Plot Twist", "Bold Move", "Ghosting",
+    "Mixed Signals", "First Spark", "Late Night Call", "Charm Offensive", "Hot Take"
+  ],
+  "truths": [
+    "What is the boldest pickup line you ever actually used or heard?",
+    "What is your biggest instant 'green flag' on a first date?",
+    "Have you ever typed a risky text, stared at it for 10 minutes, and deleted it?",
+    "Who in this room has the smoothest charm without even trying?",
+    "What is the funniest awkward date story you can laugh about now?",
+    "Have you ever accidentally liked a 3-year-old photo while scrolling someone's profile?",
+    "What is an unpopular dating opinion you will boldly defend?",
+    "What is the most dramatic crush story from your past?"
+  ],
+  "dares": [
+    "Deliver your cheesiest, funniest pickup line to the player across from you with a straight face.",
+    "Rate three fictional red flags out loud like a dramatic reality-show judge in 15 seconds.",
+    "Do your most confident red-carpet smolder pose for 10 seconds.",
+    "Read a completely innocent sentence ('Pass the salt') in your most dramatic soap-opera flirt voice.",
+    "Confess your biggest harmless green flag with a theatrical hand-on-heart gesture.",
+    "Give the room a 15-second dramatic dating-show intro pitching yourself as the mystery contestant.",
+    "Wink dramatically at three players without cracking a smile.",
+    "Invent the ultimate over-the-top romantic movie title starring yourself right now."
+  ],
+  "wkwb": [
+    {"prompt": "What makes {STAR} blush the fastest?", "kind": "choice", "options": ["Unexpected compliment", "Being put on the spot", "Teasing from friends", "Never blushes!"]},
+    {"prompt": "How bold is {STAR} at making the first move (1–10)?", "kind": "slider", "min": 1, "max": 10},
+    {"prompt": "What is {STAR}'s ultimate dating green flag?", "kind": "choice", "options": ["Great sense of humor", "Kind to everyone", "Great listener", "Spontaneous energy"]},
+    {"prompt": "Has {STAR} ever rehearsed a text in Notes before sending it?", "kind": "yes_no"},
+    {"prompt": "How fast does {STAR} catch a subtle flirt (1 = clueless, 10 = radar)?", "kind": "slider", "min": 1, "max": 10}
+  ],
+  "identities": [
+    {"secret": "Crush", "decoy": "Admirer", "category": "Flirt"},
+    {"secret": "Green Flag", "decoy": "Dealbreaker", "category": "Dating"},
+    {"secret": "Blind Date", "decoy": "Double Date", "category": "Dating"},
+    {"secret": "Wink", "decoy": "Smirk", "category": "Signals"},
+    {"secret": "Charm", "decoy": "Charisma", "category": "Vibes"}
+  ],
+  "wyr": [
+    {"a": "Go on a spontaneous mystery blind date", "b": "Re-do your most awkward past date", "category": "Spicy"},
+    {"a": "Always know when someone has a crush on you", "b": "Always know the funniest thing to say on a date", "category": "Spicy"},
+    {"a": "Send a risky voice note", "b": "Make an unexpected phone call at midnight", "category": "Spicy"},
+    {"a": "Date someone with zero filter", "b": "Date someone who speaks only in riddles", "category": "Spicy"},
+    {"a": "Receive a dramatic public serenade", "b": "Receive a secret handwritten letter", "category": "Spicy"}
+  ]
+}

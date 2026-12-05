@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="passplay_bg_dark">#0E0720</color>
+    <color name="passplay_bg_mid">#1A0B3B</color>
+    <color name="passplay_surface">#241046</color>
+    <color name="passplay_violet">#8B5CF6</color>
+    <color name="passplay_pink">#FF3D9A</color>
+    <color name="passplay_cyan">#22D3EE</color>
+    <color name="passplay_lime">#A3E635</color>
+    <color name="passplay_amber">#FBBF24</color>
+    <color name="passplay_danger">#FB7185</color>
+    <color name="passplay_text">#F5F3FF</color>
+    <color name="passplay_text_muted">#B8A9E8</color>
+</resources>

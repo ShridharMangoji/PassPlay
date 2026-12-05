@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top pass-around curved arrow (pink to amber) strictly inside 66dp safe zone (21..87) -->
+    <path
+        android:pathData="M30,42 C34,26 52,21 67,27 L64,22 L76,27 L67,36 L67,31 C55,26 40,30 35,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="22"
+                android:endX="76"
+                android:endY="42"
+                android:type="linear">
+                <item android:color="#FF3D9A" android:offset="0.0" />
+                <item android:color="#FBBF24" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bottom pass-around curved arrow (cyan to violet) -->
+    <path
+        android:pathData="M78,66 C74,82 56,87 41,81 L44,86 L32,81 L41,72 L41,77 C53,82 68,78 73,65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="66"
+                android:endX="78"
+                android:endY="86"
+                android:type="linear">
+                <item android:color="#22D3EE" android:offset="0.0" />
+                <item android:color="#8B5CF6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Center glossy phone silhouette -->
+    <path
+        android:pathData="M44,34 L64,34 C66.8,34 69,36.2 69,39 L69,69 C69,71.8 66.8,74 64,74 L44,74 C41.2,74 39,71.8 39,69 L39,39 C39,36.2 41.2,34 44,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="39"
+                android:startY="34"
+                android:endX="69"
+                android:endY="74"
+                android:type="linear">
+                <item android:color="#8B5CF6" android:offset="0.0" />
+                <item android:color="#FF3D9A" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Inner dark phone screen -->
+    <path
+        android:fillColor="#1A0B3B"
+        android:pathData="M45,38 L63,38 C64.4,38 65.5,39.1 65.5,40.5 L65.5,65.5 C65.5,66.9 64.4,68 63,68 L45,68 C43.6,68 42.5,66.9 42.5,65.5 L42.5,40.5 C42.5,39.1 43.6,38 45,38 Z" />
+    <!-- Pip friendly glowing eyes -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M49,51 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M59,51 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M49.8,50.5 m-1.4,0 a1.4,1.4 0,1 1,2.8 0 a1.4,1.4 0,1 1,-2.8 0" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M59.8,50.5 m-1.4,0 a1.4,1.4 0,1 1,2.8 0 a1.4,1.4 0,1 1,-2.8 0" />
+    <!-- Pip smile -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49,58 Q54,63 59,58"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FBBF24"
+        android:strokeLineCap="round" />
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M27,54 L29,51 L31,54 L29,57 Z" />
+    <path
+        android:fillColor="#A3E635"
+        android:pathData="M78,51 L80,48 L82,51 L80,54 Z" />
+</vector>

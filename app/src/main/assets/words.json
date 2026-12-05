@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "categories": {
+    "Movies and Shows": [
+      "Space Opera", "Time Traveler", "Silent Film", "Detective Mystery", "Haunted Mansion",
+      "Superhero Origin", "Pirate Treasure", "Alien Invasion", "Musical Comedy", "Car Chase",
+      "Zombie Survival", "Medieval Knight", "Courtroom Drama", "Spy Thriller", "Animated Fairy Tale",
+      "Desert Island", "Cooking Competition", "Quiz Show", "Sitcom Laugh Track", "Plot Twist",
+      "Cliffhanger Ending", "Stunt Double", "Red Carpet", "Director Chair", "Popcorn Bucket",
+      "Monster Island", "Robot Rebellion", "Secret Agent", "Treasure Map", "Magic Academy"
+    ],
+    "Animals": [
+      "Penguin", "Giraffe", "Octopus", "Chameleon", "Kangaroo",
+      "Flamingo", "Hedgehog", "Dolphin", "Sloth", "Peacock",
+      "Cheetah", "Koala", "Meerkat", "Pelican", "Walrus",
+      "Squirrel", "Panda", "Platypus", "Porcupine", "Raccoon",
+      "Toucan", "Jellyfish", "Camel", "Lobster", "Albatross",
+      "Crocodile", "Hamster", "Seahorse", "Firefly", "Otter"
+    ],
+    "Food and Drinks": [
+      "Margherita Pizza", "Masala Dosa", "Mango Lassi", "Cinnamon Roll", "Garlic Bread",
+      "Iced Coffee", "Samosa", "Avocado Toast", "Chocolate Fondue", "Veggie Burger",
+      "Butter Popcorn", "Waffle Cone", "Lemonade", "Ramen Bowl", "Pani Puri",
+      "Pancake Stack", "Cheese Nachos", "Hot Chocolate", "Fruit Salad", "Spring Roll",
+      "Fried Rice", "Tiramisu", "Peanut Butter", "Mint Chutney", "Grilled Sandwich",
+      "Cupcake", "Biryani", "Milkshake", "Pretzel", "Guacamole"
+    ],
+    "Everyday Objects": [
+      "Toothbrush", "Umbrella", "Alarm Clock", "Backpack", "Stapler",
+      "Flashlight", "Headphones", "Coffee Mug", "Paperclip", "Sunglasses",
+      "Pillowcase", "Hairdryer", "Keychain", "Scissors", "Water Bottle",
+      "Notebook", "Ceiling Fan", "Doormat", "Mirror", "Tape Measure",
+      "Calendar", "Charger Cable", "Lunchbox", "Broomstick", "Coaster",
+      "Sponge", "Bookmark", "Laundry Basket", "Candle", "Whistle"
+    ],
+    "Actions": [
+      "Moonwalking", "Juggling", "Sneezing", "Skateboarding", "Yawning",
+      "Parallel Parking", "Flipping Pancakes", "Tying Shoelaces", "Surfing", "Whistling",
+      "Hula Hooping", "Taking a Selfie", "Rock Climbing", "Knitting", "Tiptoeing",
+      "Blowing Bubbles", "High Fiving", "Snorkeling", "Karate Chop", "Skipping Rope",
+      "Fishing", "Sleepwalking", "Ballet Spin", "Drumming", "Arm Wrestling",
+      "Snowball Fight", "Cartwheel", "Mime Trapped", "Rowing Boat", "Conducting Orchestra"
+    ],
+    "Places": [
+      "Lighthouse", "Amusement Park", "Treehouse", "Subway Station", "Botanical Garden",
+      "Library", "Aquarium", "Mountain Peak", "Bowling Alley", "Farmers Market",
+      "Art Museum", "Rooftop Cafe", "Campground", "Airport Gate", "Ice Rink",
+      "Bookstore", "Bakery", "Volcano", "Coral Reef", "Observatory",
+      "Train Platform", "Waterfall", "Desert Oasis", "Concert Hall", "Skate Park",
+      "Castle Tower", "Cinema Lobby", "Beach Boardwalk", "Greenhouse", "Ferry Deck"
+    ],
+    "Sports": [
+      "Badminton", "Cricket", "Archery", "Table Tennis", "Volleyball",
+      "Gymnastics", "Swimming", "Fencing", "Cycling", "Basketball",
+      "Relay Race", "Ice Hockey", "Weightlifting", "Figure Skating", "Long Jump",
+      "Rowing", "Baseball", "Golf Putting", "Martial Arts", "High Jump",
+      "Kayaking", "Rugby", "Handball", "Skiing", "Shot Put",
+      "Discus Throw", "Diving", "Tennis Serve", "Marathon", "Snooker"
+    ],
+    "Famous Professions": [
+      "Astronaut", "Firefighter", "Pastry Chef", "Archaeologist", "Marine Biologist",
+      "Architect", "Magician", "Orchestra Conductor", "Veterinarian", "Pilot",
+      "Photographer", "Librarian", "News Anchor", "Cartographer", "Beekeeper",
+      "Florist", "Paramedic", "Watchmaker", "Stunt Coordinator", "Botanist",
+      "Meteorologist", "Game Designer", "Sculptor", "Dentist", "Journalist",
+      "Park Ranger", "Tailor", "Sound Engineer", "Tour Guide", "Sommelier"
+    ],
+    "Tech and Apps": [
+      "Voice Assistant", "Smartwatch", "Wireless Earbuds", "QR Scanner", "Cloud Backup",
+      "Podcast Player", "Navigation Map", "Ride Hailing", "Video Call", "Weather Radar",
+      "Fitness Tracker", "E-Book Reader", "Drone Camera", "Bluetooth Speaker", "Dark Mode",
+      "Password Manager", "Group Chat", "Music Playlist", "Calendar Alert", "Photo Filter",
+      "Screen Mirroring", "Flight Tracker", "Language Tutor", "Habit Timer", "Digital Wallet",
+      "Barcode Reader", "Noise Canceling", "Solar Powerbank", "3D Printer", "Smart Thermostat"
+    ],
+    "Songs and Music Genres": [
+      "Jazz Improv", "Classical Symphony", "Acoustic Ballad", "Hip Hop Beat", "Reggae Groove",
+      "Lo-Fi Chill", "Opera Aria", "Folk Duet", "Disco Funk", "Indie Rock",
+      "Synthwave", "Lullaby", "Marching Band", "A Cappella", "Bossa Nova",
+      "Salsa Rhythm", "Blues Guitar", "Choir Harmony", "Drum Solo", "Karaoke Anthem",
+      "Carnatic Raga", "Tabla Beat", "Flute Melody", "Violin Concerto", "Campfire Singalong",
+      "Electronic Drop", "Swing Dance", "Soul Chorus", "Country Twang", "Ambient Rain"
+    ]
+  },
+  "localized": {
+    "kn": [
+      "ಆನೆ", "ಮಸಾಲೆ ದೋಸೆ", "ಕ್ರಿಕೆಟ್", "ಮಳೆಬಿಲ್ಲು", "ಬೆಂಗಳೂರು",
+      "ಕಡಲೆಕಾಯಿ", "ವಿಮಾನ", "ಕಿಟಕಿ", "ಸಂಗೀತ", "ನವಿಲು",
+      "ಮಾವಿನಹಣ್ಣು", "ದೀಪಾವಳಿ", "ಪುಸ್ತಕ", "ಚಂದ್ರ", "ನದಿ",
+      "ಕಾಫಿ", "ಸೈಕಲ್", "ಗುಲಾಬಿ", "ಬಸ್ ನಿಲ್ದಾಣ", "ಶಾಲೆ",
+      "ಕ್ಯಾಮೆರಾ", "ಕಡಲತೀರ", "ಬೆಟ್ಟ", "ತಬಲಾ", "ನೃತ್ಯ",
+      "ಚಿಟ್ಟೆ", "ಬಲೂನ್", "ಕೊಡೆ", "ಗಡಿಯಾರ", "ತಾರೆ"
+    ],
+    "hi": [
+      "हाथी", "समोसा", "क्रिकेट", "इंद्रधनुष", "पतंग",
+      "गुलाब जामुन", "रेलगाड़ी", "बांसुरी", "मोर", "आम",
+      "दिवाली", "किताब", "चाँद", "नदी", "चाय",
+      "साइकिल", "बगीचा", "सिनेमा", "स्कूल", "कैमरा",
+      "समुद्र तट", "पहाड़", "तबला", "नृत्य", "तितली",
+      "गुब्बारा", "छाता", "घड़ी", "तारा", "मिठाई"
+    ]
+  }
+}

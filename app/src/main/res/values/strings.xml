@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PassPlay</string>
+    <string name="app_tagline">One phone. Pass it around. Everyone plays.</string>
+    <string name="splash_sub">No Wi-Fi · No Account · Just Pass It</string>
+    <string name="btn_tap_to_start">Tap to Start</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_got_it">Got it, Let\'s Play!</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_change_game">Change Game</string>
+    <string name="btn_share_score">Share Score</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="btn_challenge_friends">Challenge Friends</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Onboarding & Age Gate -->
+    <string name="onboard_1_title">One Phone</string>
+    <string name="onboard_1_body">Turn any smartphone into a living-room party console. Zero Wi-Fi, zero sign-ups.</string>
+    <string name="onboard_2_title">Pass It Around</string>
+    <string name="onboard_2_body">Hold-to-reveal screens keep secrets safe so nobody peeks when you pass the phone.</string>
+    <string name="onboard_3_title">Everyone Plays</string>
+    <string name="onboard_3_body">2 to 12 players, 6 party modes, local scoreboards, and your own custom decks.</string>
+    <string name="age_gate_title">Quick Age Check</string>
+    <string name="age_gate_body">PassPlay is designed for players aged 13 and older. Please confirm before joining the party.</string>
+    <string name="age_gate_confirm">I am 13 or older</string>
+    <string name="spicy_gate_title">18+ Pack Confirmation</string>
+    <string name="spicy_gate_body">The Spicy pack contains bold, flirty party prompts intended strictly for players 18 and older.</string>
+    <string name="spicy_gate_confirm">I am 18 or older</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Let\'s Party!</string>
+    <string name="home_last_group">Last group (%1$d)</string>
+    <string name="home_challenge_code">Have a Challenge Code?</string>
+    <string name="home_enter_code">Enter code (e.g. PP-GUESS-12)</string>
+    <string name="home_start_challenge">Accept Challenge</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_premium_packs">Premium Packs</string>
+    <string name="cd_scoreboard">Local Scoreboard</string>
+
+    <!-- Game Names & Descriptions -->
+    <string name="game_guess_title">Guess the Word</string>
+    <string name="game_guess_sub">Tilt, shout clues, beat the clock</string>
+    <string name="game_tod_title">Truth or Dare</string>
+    <string name="game_tod_sub">Spin the wheel, pick your fate</string>
+    <string name="game_wkwb_title">Who Knows Whom Best?</string>
+    <string name="game_wkwb_sub">Answer secretly, let friends guess</string>
+    <string name="game_secret_title">Secret Identity</string>
+    <string name="game_secret_sub">One word clues, catch the imposter</string>
+    <string name="game_wyr_title">Would You Rather?</string>
+    <string name="game_wyr_sub">Impossible choices &amp; group debates</string>
+    <string name="game_custom_title">Custom Questions</string>
+    <string name="game_custom_sub">Write &amp; swap your own party cards</string>
+
+    <!-- Setup & Shared Flow -->
+    <string name="setup_title">Party Setup</string>
+    <string name="setup_players">Players (2–12)</string>
+    <string name="setup_add_player">Add player name</string>
+    <string name="setup_quick_add">Quick Add</string>
+    <string name="setup_rounds">Rounds</string>
+    <string name="setup_packs">Content Packs</string>
+    <string name="setup_difficulty">Vibe Level</string>
+    <string name="setup_start_game">Start Party!</string>
+    <string name="pass_phone_to">Pass the phone to</string>
+    <string name="pass_phone_tap">Tap when you have the phone</string>
+    <string name="hold_to_reveal">Hold to reveal</string>
+    <string name="dont_let_peek">Don\'t let others peek!</string>
+    <string name="pause_title">Pause Party?</string>
+    <string name="pause_body">Leaving now will end the current round. Are you sure?</string>
+    <string name="pause_resume">Resume Game</string>
+    <string name="pause_exit">Exit to Home</string>
+
+    <!-- Gameplay Specific -->
+    <string name="guess_correct">Correct ✓</string>
+    <string name="guess_pass">Pass ↑</string>
+    <string name="guess_tilt_hint">Tilt down = Correct · Tilt up = Pass</string>
+    <string name="guess_calibrate">Hold phone at forehead level to start</string>
+    <string name="tod_truth">TRUTH</string>
+    <string name="tod_dare">DARE</string>
+    <string name="tod_random">Surprise Me</string>
+    <string name="tod_spin">Spin the Wheel!</string>
+    <string name="tod_done">Done (+2)</string>
+    <string name="tod_skip">Skip (-1)</string>
+    <string name="tod_chicken">Chicken Out (0)</string>
+    <string name="wkwb_star">Star: %1$s</string>
+    <string name="wkwb_secret_prompt">Answer privately about yourself</string>
+    <string name="wkwb_guess_prompt">Guess what %1$s picked!</string>
+    <string name="secret_imposter">IMPOSTER</string>
+    <string name="secret_crew">YOUR SECRET WORD</string>
+    <string name="secret_clue_phase">One-Word Clue Round</string>
+    <string name="secret_discuss_phase">Discussion Time</string>
+    <string name="secret_vote_phase">Vote the Imposter</string>
+    <string name="wyr_header">Would you rather…</string>
+    <string name="wyr_predict">Predict the majority (+1 bonus)</string>
+    <string name="wyr_group_mode">Show of Hands (Quick)</string>
+    <string name="wyr_private_mode">Private Pass-the-Phone</string>
+
+    <!-- Custom Questions -->
+    <string name="custom_my_questions">My Questions</string>
+    <string name="custom_search_hint">Search custom cards…</string>
+    <string name="custom_add">Add Card</string>
+    <string name="custom_import">Import JSON</string>
+    <string name="custom_export">Export JSON</string>
+    <string name="custom_empty">No custom cards yet! Tap + to write your first inside joke.</string>
+
+    <!-- Scoreboard, Break, Packs, Share -->
+    <string name="score_title">Local Scoreboard</string>
+    <string name="score_this_game">This Game</string>
+    <string name="score_all_time">All-Time</string>
+    <string name="score_mvp">MVP</string>
+    <string name="score_reset">Reset Scoreboard</string>
+    <string name="score_reset_confirm">Clear all saved sessions and scores on this device?</string>
+    <string name="break_title">Quick Break!</string>
+    <string name="break_continue_in">Continue in %1$ds</string>
+    <string name="break_go_ad_free">Go ad-free 👑</string>
+    <string name="ad_badge">Ad</string>
+    <string name="packs_title">Premium Packs</string>
+    <string name="packs_all_access">All-Access Bundle</string>
+    <string name="packs_all_access_sub">Remove Ads + All 4 Themed Packs · Best Value</string>
+    <string name="packs_restore">Restore Purchases</string>
+    <string name="packs_preview">Preview 3 cards</string>
+    <string name="packs_owned">Owned</string>
+    <string name="packs_unavailable">Unavailable</string>
+    <string name="share_title">Share &amp; Challenge</string>
+    <string name="share_beat_score">Beat my score!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_sound">Sound Effects</string>
+    <string name="settings_vibration">Haptic Vibration</string>
+    <string name="settings_tilt">Tilt Controls (Guess the Word)</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_animations">High-Energy Animations</string>
+    <string name="settings_keep_awake">Keep Screen Awake</string>
+    <string name="settings_profanity">Soft Profanity Filter</string>
+    <string name="settings_privacy_choices">Privacy &amp; Ad Choices</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_terms">Terms of Use</string>
+    <string name="settings_rate">Rate PassPlay</string>
+    <string name="settings_share_app">Share PassPlay</string>
+    <string name="settings_about">About PassPlay</string>
+    <string name="settings_reset_all">Reset All Local Data</string>
+</resources>

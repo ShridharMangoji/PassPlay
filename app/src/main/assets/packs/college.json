@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "packId": "college",
+  "words": [
+    "All-Nighter", "Canteen Samosa", "Attendance Sheet", "Group Project", "Semester Exam",
+    "Hostel Warden", "Pop Quiz", "Lecture Hall", "Campus Fest", "Lab Coat",
+    "Library Nap", "Study Group", "Backbencher", "Surprise Viva", "Grad Cap"
+  ],
+  "truths": [
+    "What is the wildest excuse you ever gave for submitting an assignment late?",
+    "Have you ever fallen asleep with your eyes practically open during a morning lecture?",
+    "Who in this room carries every group project and who just makes the title slide?",
+    "What is the most chaotic exam-night cramming story you survived?",
+    "Have you ever pretended to understand a professor's question and hoped they moved on?",
+    "What is the funniest thing that ever happened in a hostel or dorm hallway?",
+    "Which subject made you question all of your life choices?",
+    "What is the most impulsive midnight canteen or food run you ever went on?"
+  ],
+  "dares": [
+    "Give a passionate 20-second viva defense explaining why sleep should count as lab credit.",
+    "Act like a sleepy student sneaking into the back row 15 minutes late.",
+    "Pitch a fake college club everyone here must join in 15 seconds.",
+    "Do a dramatic professor impression announcing a surprise pop quiz right now.",
+    "Mime packing an entire semester's books into one tiny backpack in 10 seconds.",
+    "Give an over-the-top graduation speech thanking instant noodles.",
+    "Recite a fake excuse email out loud in the most formal voice possible.",
+    "Lead a 10-second campus fest cheer with everyone clapping along!"
+  ],
+  "wkwb": [
+    {"prompt": "Where does {STAR} usually sit in a lecture hall?", "kind": "choice", "options": ["Front row keen", "Middle stealth zone", "Back row legend", "Joining from bed"]},
+    {"prompt": "How many hours before a deadline does {STAR} start working?", "kind": "choice", "options": ["A week early", "The night before", "2 hours before", "Submitting at 11:59 PM"]},
+    {"prompt": "What is {STAR}'s ultimate exam-week fuel?", "kind": "choice", "options": ["Strong coffee", "Hot chai", "Instant noodles", "Power naps"]},
+    {"prompt": "How likely is {STAR} to organize the campus fest (1–10)?", "kind": "slider", "min": 1, "max": 10},
+    {"prompt": "Does {STAR} actually take neat color-coded notes?", "kind": "yes_no"}
+  ],
+  "identities": [
+    {"secret": "Midterm", "decoy": "Pop Quiz", "category": "Campus"},
+    {"secret": "Canteen", "decoy": "Cafeteria", "category": "Campus"},
+    {"secret": "Hostel", "decoy": "Apartment", "category": "Campus"},
+    {"secret": "Professor", "decoy": "Mentor", "category": "Campus"},
+    {"secret": "Internship", "decoy": "Workshop", "category": "Campus"}
+  ],
+  "wyr": [
+    {"a": "Have zero 8 AM classes forever", "b": "Have zero Friday classes forever", "category": "College"},
+    {"a": "Ace every viva without studying", "b": "Write every essay in 10 minutes flat", "category": "College"},
+    {"a": "Unlimited free canteen snacks", "b": "Instant 100% attendance pass", "category": "College"},
+    {"a": "Do a solo project", "b": "Do a group project with random classmates", "category": "College"},
+    {"a": "Live in a lively hostel wing", "b": "Live in a quiet studio near campus", "category": "College"}
+  ]
+}
